@@ -413,6 +413,43 @@ footer {
     video {
         display: none;
     }
+
+    .contenedor_main1_2 {
+        display: flex;
+    }
+
+    .tabs {
+        display: block;
+    }
+
+    .tab {
+        text-align: center;
+    }
+
+    .formulario {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .item_formulario {
+        width: 100%;
+    }
+
+    .item_formulario input, .item_formulario select {
+        width: 100%;
+    }
+
+    .boton_formulario {
+        height: 3rem;
+        border-radius: 15px;
+        margin: 30px;
+    }
+
+    .contenedor_main2_1 {
+        grid-template-columns: repeat(2, 33%);
+        grid-template-rows: repeat(3, 1fr);
+    }
 }
 
 
@@ -427,6 +464,54 @@ footer {
     aside {
         display: none;
     }
+
+    .contenedor_main1_2 {
+        display: flex;
+    }
+
+    .tabs {
+        display: block;
+    }
+
+    .tab {
+        text-align: center;
+    }
+
+    .formulario {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .item_formulario {
+        width: 100%;
+    }
+
+    .item_formulario input, .item_formulario select {
+        width: 100%;
+    }
+
+    .boton_formulario {
+        height: 3rem;
+        border-radius: 15px;
+        margin: 30px;
+    }
+
+    .contenedor_main2_1 {
+        grid-template-columns: repeat(2, 33%);
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+    .detalles, .oferta, .flash, .precio_antiguo {
+        display: none;
+    }
+    
+    .contenedor_grid {
+        grid-template-areas: "header header"
+                            "main1 main1"
+                            "main2 main2"
+                            "footer footer";
+    }
 }
 
 
@@ -440,5 +525,68 @@ footer {
 
     aside {
         display: none;
+    }
+
+    .contenedor_main1_2 {
+        display: flex;
+    }
+
+    .tabs {
+        display: block;
+    }
+
+    .tab {
+        text-align: center;
+    }
+
+    .formulario {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .item_formulario {
+        width: 100%;
+    }
+
+    .item_formulario input, .item_formulario select {
+        width: 100%;
+    }
+
+    .boton_formulario {
+        height: 3rem;
+        border-radius: 15px;
+        margin: 30px;
+    }
+
+    .contenedor_main2_1 {
+        display: block;
+    }
+
+    .detalles, .oferta, .flash, .precio_antiguo {
+        display: none;
+    }
+    
+    .contenedor_grid {
+        grid-template-areas: "header header"
+                            "main1 main1"
+                            "main2 main2"
+                            "footer footer";
+    }
+
+    .tarjeta {
+        height: 200px;
+    }
+
+    .tarjeta img {
+        object-fit: cover;
+    }
+
+    .gestion_reserva, .ayuda, .agencias, .idioma {
+        display: none;
+    }
+
+    .contenedor_main2_1 {
+        background-image: none;
     }
 }

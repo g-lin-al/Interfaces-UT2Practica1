@@ -18,6 +18,8 @@
 :root {
     --color-negro: black;
     --color-blanco: white;
+    --color-gris: grey;
+    --color-rojo: red;
     --color-azul: rgb(135, 135, 255);
     --head-color-1: lightgreen;
     --head-color-2: yellow;
@@ -59,7 +61,7 @@ footer {
                          "main2 main2"
                          "footer footer";
     grid-template-columns: 1fr 5fr;
-    grid-template-rows: 100px 1fr 1fr 1fr;
+    grid-template-rows: 100px repeat(3, auto);
     width: 100%;
 }
 
@@ -177,7 +179,7 @@ nav > div:hover {
 }
 
 
-/* MAIN */
+/* MAIN 1 */
 
 
 .contenedor_main1_1 {
@@ -238,19 +240,19 @@ video {
 .tab {
     padding: 10px;
     margin: 10px;
+    color: var(--color-gris);
 }
 
-.tab:hover {
+.tab:hover, .active {
     border-bottom: 2px solid var(--color-azul);
-}
-
-.active {
-    border-bottom: 2px solid var(--color-azul);
+    color: var(--color-negro);
+    cursor: pointer;
 }
 
 .formulario {
     display: flex;
     justify-content: space-around;
+    padding: 15px;
 }
 
 .item_formulario {
@@ -270,4 +272,135 @@ video {
     width: 100px;
     background-color: var(--color-fondos);
     border-radius: 25px;
+}
+
+
+/* MAIN 2 */
+
+
+.contenedor_main2 h2 {
+    background-color: var(--color-fondos);
+    color: var(--color-negro);
+    text-align: center;
+    font-weight: bold;
+}
+
+.tarjeta {
+    grid-template: "card";
+    margin: 20px 30px;
+    border-radius: 15px 15px 15px 15px;
+    background-color: var(--color-blanco);
+    grid-template: "card";
+    border: 2px solid var(--color-gris);
+}
+
+.contenedor_main2_1 {
+    display: grid;
+    grid-template-areas: "card";
+    grid-template-columns: repeat(3, 25%);
+    grid-template-rows: repeat(2, 1fr);
+    width: 100%;
+    justify-content: right;
+    background-image: url(./multimedia/fondo_main.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.contenido_tarjeta {
+    height: 100%;
+}
+
+.contenido_tarjeta img {
+    width: 100%;
+    height: 50%;
+    border-radius: 15px 15px 0 0;
+}
+
+.contenido_tarjeta h3 {
+    height: 5%;
+    color: var(--color-gris);
+    text-align: center;
+}
+
+.detalles {
+    height: 20%;
+    color: var(--color-gris);
+    padding: 10px;
+}
+
+.oferta {
+    color: var(--color-rojo);
+    text-align: center;
+}
+
+.flash {
+    font-weight: bold;
+    text-align: right;
+}
+
+.precio_antiguo {
+    font-size: 0.8rem;
+    color: var(--color-gris);
+    text-decoration: line-through;
+    text-align: right;
+}
+
+.precio_nuevo {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.precio_nuevo p {
+    height: 2rem;
+    width: 35%;
+    background-color: var(--color-fondos-claro);
+    border-radius: 15px 0 0 0;
+    border-right: 2px solid var(--color-blanco);
+    text-align: center;
+}
+
+.precio_nuevo button {
+    height: 2rem;
+    width: 10%;
+    background-color: var(--color-fondos-claro);
+    border-radius: 0 0 15px 0;
+    border: none;
+}
+
+
+/* FOOTER */
+
+
+footer {
+    background-image: url(./multimedia/fondo_cabecera.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.contenedor_footer {
+    padding: 15px;
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+}
+
+.contenedor_footer img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.enlaces_footer li {
+    list-style-type: none;
+    margin: 10px;
+}
+
+.enlaces_footer h4 {
+    margin: 10px;
+}
+
+.footer_bottom {
+    text-align: center;
+    margin: 30px 0;
 }

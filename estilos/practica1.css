@@ -404,3 +404,41 @@ footer {
     text-align: center;
     margin: 30px 0;
 }
+
+
+/* RESPONSIVE: ENTRE 1000px & 1300px */
+
+
+@media (min-width: 1000px) and (max-width: 1300px) {
+    video {
+        display: none;
+    }
+}
+
+
+/* RESPONSIVE: ENTRE 800px & 1000px */
+
+
+@media (min-width: 800px) and (max-width: 1000px) {
+    video {
+        display: none;
+    }
+
+    aside {
+        display: none;
+    }
+}
+
+
+/* RESPONSIVE: MENOS DE 800px */
+
+
+@media (max-width: 800px) {
+    video {
+        display: none;
+    }
+
+    aside {
+        display: none;
+    }
+}

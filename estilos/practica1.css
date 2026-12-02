@@ -326,7 +326,7 @@ video {
 }
 
 .precio_antiguo {
-    /* Ya que los precios están contenidos en etiquetas diferentes, necesitan unificarse en bloque para poder alinearlos a la derecha sin problema, ya que aparte del primero no lo hacen correctamente de base */
+    /* Ya que los precios están contenidos en etiquetas diferentes, necesitan unificarse en bloque para poder alinearlos a la derecha sin problema, puesto que aparte del primero no lo hacen correctamente de base */
     display: block;
     width: 100%;
     font-size: 0.8rem;

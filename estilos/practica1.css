@@ -271,6 +271,7 @@ video {
 }
 
 .tarjeta {
+    height: 475px;
     grid-template: "card";
     margin: 20px 30px;
     border-radius: 15px 15px 15px 15px;
@@ -292,6 +293,7 @@ video {
 }
 
 .contenido_tarjeta {
+    position: relative;
     height: 100%;
 }
 
@@ -299,16 +301,16 @@ video {
     width: 100%;
     height: 50%;
     border-radius: 15px 15px 0 0;
+    object-fit: cover;
 }
 
 .contenido_tarjeta h3 {
-    height: 5%;
+    font-size: 2rem;
     color: var(--color-gris);
     text-align: center;
 }
 
 .detalles {
-    height: 20%;
     color: var(--color-gris);
     padding: 10px;
 }
@@ -324,6 +326,9 @@ video {
 }
 
 .precio_antiguo {
+    /* Ya que los precios están contenidos en etiquetas diferentes, necesitan unificarse en bloque para poder alinearlos a la derecha sin problema, ya que aparte del primero no lo hacen correctamente de base */
+    display: block;
+    width: 100%;
     font-size: 0.8rem;
     color: var(--color-gris);
     text-decoration: line-through;
@@ -331,24 +336,30 @@ video {
 }
 
 .precio_nuevo {
+    width: 100%;
     display: flex;
-    justify-content: flex-end;
+    position: absolute; /* Para alinear el propio contenedor abajo */
+    bottom: 0;
+    height: 2rem;
+    justify-content: flex-end; /* Para alinear el contenido al final */
     align-items: flex-end;
 }
 
 .precio_nuevo p {
-    height: 2rem;
+    height: 100%;
     width: 35%;
-    background-color: var(--color-fondos-claro);
+    background-color: var(--color-fondos);
     border-radius: 15px 0 0 0;
     border-right: 2px solid var(--color-blanco);
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .precio_nuevo button {
-    height: 2rem;
+    height: 100%;
     width: 10%;
-    background-color: var(--color-fondos-claro);
+    background-color: var(--color-fondos);
     border-radius: 0 0 15px 0;
     border: none;
 }
@@ -487,6 +498,10 @@ footer {
         grid-template-rows: repeat(3, 1fr);
     }
 
+    .tarjeta {
+        height: 200px;
+    }
+    
     .detalles, .oferta, .flash, .precio_antiguo {
         display: none;
     }
